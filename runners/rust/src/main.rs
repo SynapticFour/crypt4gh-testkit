@@ -70,7 +70,7 @@ fn run_file(meta: &Meta, body: &[u8]) -> (&'static str, String) {
 
 fn run_key(meta: &Meta, body: &[u8]) -> (&'static str, String) {
 	let kind = one(meta, "kind").unwrap_or_default();
-	let path: PathBuf = std::env::temp_dir().join(format!("c4gh-testkit-{}.key", std::process::id()));
+	let path: PathBuf = std::env::temp_dir().join("c4gh-testkit.key");
 	std::fs::write(&path, body).unwrap();
 	let private = kind.ends_with("private key");
 	let passphrase = one(meta, "passphrase").unwrap_or_default().to_string();

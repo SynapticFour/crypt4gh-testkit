@@ -60,7 +60,7 @@
 {"vector": "key/c4gh_bad_magic", "expect": "key failure", "result": "pass", "detail": "Invalid key format"}
 {"vector": "key/c4gh_bcrypt", "expect": "success", "result": "pass", "detail": ""}
 {"vector": "key/c4gh_bcrypt_wrong_passphrase", "expect": "wrong passphrase", "result": "pass", "detail": "Invalid key format"}
-{"vector": "key/c4gh_not_pem", "expect": "key failure", "result": "pass", "detail": "Invalid PEM file length. The file (\"/tmp/c4gh-testkit-15688.key\") is not 3 lines long"}
+{"vector": "key/c4gh_not_pem", "expect": "key failure", "result": "pass", "detail": "Invalid PEM file length. The file (\"/tmp/c4gh-testkit.key\") is not 3 lines long"}
 {"vector": "key/c4gh_pbkdf2", "expect": "success", "result": "fail", "detail": "error: Unsupported KDF: pbkdf2_hmac_sha256"}
 {"vector": "key/c4gh_public", "expect": "success", "result": "pass", "detail": ""}
 {"vector": "key/c4gh_public_low_order", "expect": "key failure", "result": "pass", "detail": "Unable to create shared key: the public key is invalid (low order)"}
