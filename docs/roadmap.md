@@ -9,8 +9,10 @@
       plaintext (round-trip vectors, since outputs contain random nonces).
 - [ ] OpenSSH keys with `aes128/192-ctr` and `aes*-cbc`.
 - [ ] Vectors for the open questions, once decided.
-- [ ] A separate, clearly marked set for format extensions that are not part of version 1
-      (for example an AEAD data mode with sequence numbers), so version 1 stays untouched.
+- [x] A separate, clearly marked set for format extensions that are not part of version 1:
+      `extensions/aead-draft-pr736/` (AEAD mode with sequence numbers).
+- [ ] Extension set for AEAD files that were cut and re-shared (closing segment written by the
+      rearranging party), once an implementation supports it.
 
 ## Runners
 

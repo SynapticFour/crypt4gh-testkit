@@ -26,6 +26,7 @@ Current results for the implementations with a runner in this repository are in
 | --- | --- |
 | `testdata/file/` | encrypted files: valid, broken, and the limits of format version 1 |
 | `testdata/key/` | Crypt4GH private and public key files, OpenSSH ed25519 keys |
+| `extensions/` | vectors for proposed extensions that are **not** format version 1, one directory each |
 | `generator/` | the program that writes every vector (`python3 generator/generate.py`) |
 | `runners/` | runners for existing implementations and `matrix.py`, which writes `RESULTS.md` |
 | `docs/` | the key file format, open questions about the specification, the roadmap |
@@ -92,6 +93,15 @@ Two vectors, `limitation_truncated_at_boundary` and `limitation_segments_reorder
 position, so a file cut at a segment boundary, or with segments swapped, still decrypts without an
 error. These vectors make the behaviour visible. Applications that need to detect it must check the
 length or a digest of the plaintext themselves.
+
+## Extensions
+
+Proposed extensions of the format get their own directory under `extensions/`, with a README that
+says what they change and where they come from, and their own results. `testdata/` stays exactly
+format version 1.
+
+- [`extensions/aead-draft-pr736/`](extensions/aead-draft-pr736/): AEAD mode, which binds each
+  segment to its position and detects files cut at a segment boundary.
 
 ## Using the vectors
 

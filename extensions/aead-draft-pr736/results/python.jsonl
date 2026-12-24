@@ -1,0 +1,18 @@
+{"implementation": "crypt4gh (Python) 1.8.6"}
+{"vector": "file/closing_segment_missing", "expect": "payload failure", "result": "pass", "detail": "ValueError: Unsupported bulk encryption method: 1"}
+{"vector": "file/cut_at_boundary", "expect": "payload failure", "result": "pass", "detail": "ValueError: Unsupported bulk encryption method: 1"}
+{"vector": "file/empty", "expect": "success", "result": "fail", "detail": "error: ValueError: Unsupported bulk encryption method: 1"}
+{"vector": "file/empty_without_closing_segment", "expect": "payload failure", "result": "pass", "detail": "ValueError: Unsupported bulk encryption method: 1"}
+{"vector": "file/missing_sequence_number", "expect": "packet failure", "result": "pass", "detail": "ValueError: Unsupported bulk encryption method: 1"}
+{"vector": "file/mixed_methods", "expect": "packet failure", "result": "pass", "detail": "ValueError: Unsupported bulk encryption method: 1"}
+{"vector": "file/one_full_segment", "expect": "success", "result": "fail", "detail": "error: ValueError: Unsupported bulk encryption method: 1"}
+{"vector": "file/range_across_segments", "expect": "success", "result": "fail", "detail": "error: ValueError: Unsupported bulk encryption method: 1"}
+{"vector": "file/range_to_end", "expect": "success", "result": "fail", "detail": "error: ValueError: Unsupported bulk encryption method: 1"}
+{"vector": "file/segment_duplicated", "expect": "payload failure", "result": "pass", "detail": "ValueError: Unsupported bulk encryption method: 1"}
+{"vector": "file/segment_without_aad", "expect": "payload failure", "result": "pass", "detail": "ValueError: Unsupported bulk encryption method: 1"}
+{"vector": "file/segments_swapped", "expect": "payload failure", "result": "pass", "detail": "ValueError: Unsupported bulk encryption method: 1"}
+{"vector": "file/sequence_wraps", "expect": "success", "result": "fail", "detail": "error: ValueError: Unsupported bulk encryption method: 1"}
+{"vector": "file/short_text", "expect": "success", "result": "fail", "detail": "error: ValueError: Unsupported bulk encryption method: 1"}
+{"vector": "file/three_segments", "expect": "success", "result": "fail", "detail": "error: ValueError: Unsupported bulk encryption method: 1"}
+{"vector": "file/two_runs_same_key", "expect": "success", "result": "fail", "detail": "error: ValueError: Unsupported bulk encryption method: 1"}
+{"vector": "file/wrong_sequence_number", "expect": "payload failure", "result": "pass", "detail": "ValueError: Unsupported bulk encryption method: 1"}

@@ -121,7 +121,8 @@ fn main() {
 	let label = std::env::var("IMPLEMENTATION").unwrap_or_else(|_| "crypt4gh-rs (SynapticFour, main)".into());
 	println!("{{\"implementation\": {}}}", json(&label));
 	for (sub, f) in [("file", run_file as fn(&Meta, &[u8]) -> _), ("key", run_key)] {
-		let mut paths: Vec<_> = std::fs::read_dir(root.join(sub)).unwrap().map(|e| e.unwrap().path()).collect();
+		let Ok(dir) = std::fs::read_dir(root.join(sub)) else { continue };
+		let mut paths: Vec<_> = dir.map(|e| e.unwrap().path()).collect();
 		paths.sort();
 		for path in paths {
 			let (meta, body) = parse(&path);

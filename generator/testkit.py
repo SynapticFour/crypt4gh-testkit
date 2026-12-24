@@ -82,8 +82,8 @@ def shared_key(dh: bytes, reader_public: bytes, writer_public: bytes) -> bytes:
     return hashlib.blake2b(dh + reader_public + writer_public, digest_size=64).digest()[:32]
 
 
-def aead(key: bytes, nonce: bytes, plaintext: bytes) -> bytes:
-    return ChaCha20Poly1305(key).encrypt(nonce, plaintext, None)
+def aead(key: bytes, nonce: bytes, plaintext: bytes, aad: bytes | None = None) -> bytes:
+    return ChaCha20Poly1305(key).encrypt(nonce, plaintext, aad or None)
 
 
 def flip(data: bytes, index: int) -> bytes:
@@ -173,10 +173,12 @@ class Vector:
         self.body += magic + le32(version) + le32(n) + b"".join(packets)
         return self
 
-    def segment(self, key: bytes, plaintext: bytes, released: bool = True, tamper: str | None = None) -> bytes:
+    def segment(
+        self, key: bytes, plaintext: bytes, released: bool = True, tamper: str | None = None, aad: bytes | None = None
+    ) -> bytes:
         """Appends one encrypted segment. `released` adds the plaintext to the expected output."""
         nonce = self.rng.bytes(12)
-        sealed = aead(key, nonce, plaintext)
+        sealed = aead(key, nonce, plaintext, aad)
         seg = nonce + sealed
         if tamper == "mac":
             seg = flip(seg, len(seg) - 1)

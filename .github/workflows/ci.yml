@@ -50,3 +50,33 @@ jobs:
       # not that a vector is wrong.
       - name: RESULTS.md is up to date
         run: git diff --exit-code RESULTS.md results
+
+  extensions:
+    name: Extension results match
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: SynapticFour/crypt4gh-rs
+          ref: next
+          path: crypt4gh-rs-next
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # master
+        with:
+          toolchain: stable
+      - name: AEAD draft (hts-specs PR #736)
+        env:
+          E: extensions/aead-draft-pr736
+        run: |
+          pip install crypt4gh==1.8.6
+          python3 runners/python/run.py "$E" > "$E/results/python.jsonl"
+          cp -r runners/rust /tmp/runner-next && rm -f /tmp/runner-next/Cargo.lock
+          sed -i "s|^crypt4gh = .*|crypt4gh = { path = \"$PWD/crypt4gh-rs-next\" }|" /tmp/runner-next/Cargo.toml
+          cargo build --release --manifest-path /tmp/runner-next/Cargo.toml
+          IMPLEMENTATION="crypt4gh-rs (SynapticFour, next)" /tmp/runner-next/target/release/crypt4gh-testkit-runner "$E" > "$E/results/rust-next.jsonl"
+          python3 runners/matrix.py "$E/results" "$E/RESULTS.md"
+          cat "$E/RESULTS.md" >> "$GITHUB_STEP_SUMMARY"
+          git diff --exit-code "$E"

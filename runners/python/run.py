@@ -93,6 +93,8 @@ def main():
     root = Path(sys.argv[1])
     print(json.dumps({"implementation": f"crypt4gh (Python) {crypt4gh.__version__}"}))
     for sub, fn in (("file", run_file), ("key", run_key)):
+        if not (root / sub).is_dir():
+            continue
         for path in sorted((root / sub).iterdir()):
             meta, body = parse(path)
             result, detail = fn(meta, body)
