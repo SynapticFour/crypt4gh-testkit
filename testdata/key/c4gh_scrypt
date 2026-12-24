@@ -1,0 +1,10 @@
+kind: crypt4gh private key
+expect: success
+secret key: 80ff666e78d642ab846e87243f58185bb830f76892313e1212910274762f6487
+public key: 9df44cca6d56d91f323435be3b1e736d2148f2c765d8d13e1b35ee2eb3f6d531
+passphrase: correct horse battery staple
+comment: Private key encrypted with scrypt (N=2^14, r=8, p=1) and ChaCha20-Poly1305.
+
+-----BEGIN CRYPT4GH PRIVATE KEY-----
+YzRnaC12MQAGc2NyeXB0ABQAAAAAhtOunhYNpnD6n7ppl6ENtgARY2hhY2hhMjBfcG9seTEzMDUAPCJNsYEezyjFZ6yAkR83XwTnp/G6GYDrU6fu2+Gps9KV+2S7RR7WABnfE630tv0Ma7iOWzjnw/oXhyQb/g==
+-----END CRYPT4GH PRIVATE KEY-----

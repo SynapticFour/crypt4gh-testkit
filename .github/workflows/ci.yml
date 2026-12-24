@@ -1,0 +1,52 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "17 4 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  reproducible:
+    name: Vectors are reproducible
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r generator/requirements.txt
+      - run: python3 generator/generate.py
+      - name: Generated files match the committed ones
+        run: git diff --exit-code --stat testdata
+
+  results:
+    name: Results match RESULTS.md
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # master
+        with:
+          toolchain: stable
+      - name: Python reference
+        run: |
+          pip install crypt4gh==1.8.6
+          python3 runners/python/run.py testdata > results/python.jsonl
+      - name: crypt4gh-rs
+        run: |
+          cargo build --release --manifest-path runners/rust/Cargo.toml
+          runners/rust/target/release/crypt4gh-testkit-runner testdata > results/rust.jsonl
+      - run: python3 runners/matrix.py
+      - name: Summary
+        run: cat RESULTS.md >> "$GITHUB_STEP_SUMMARY"
+      # Implementations change over time; a difference here means RESULTS.md needs an update,
+      # not that a vector is wrong.
+      - name: RESULTS.md is up to date
+        run: git diff --exit-code RESULTS.md results

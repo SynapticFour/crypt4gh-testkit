@@ -1,0 +1,10 @@
+kind: crypt4gh private key
+expect: key failure
+secret key: 1669b6a7901159ab9c9c908179b914efdef3cae796029b9d0a665f6916885cfc
+public key: 569c25cf3f4a546b8cf9bba3ace9df424fa2d8aa76ba65440418cad08816396b
+passphrase: passphrase
+comment: Unknown ciphername 'aes256_gcm'.
+
+-----BEGIN CRYPT4GH PRIVATE KEY-----
+YzRnaC12MQAGc2NyeXB0ABQAAAAAeXa6nYdTin1k4KR/lGTypwAKYWVzMjU2X2djbQA8QTWGfHK36mZdRixmHz4AwPUobzDf/GBqdneRzX2gSQzIWJ5BpRD8X1DSyOM6Tt3waXyGI6ZWyyPkcr6G
+-----END CRYPT4GH PRIVATE KEY-----

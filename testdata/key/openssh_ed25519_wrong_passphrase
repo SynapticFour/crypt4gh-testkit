@@ -1,0 +1,15 @@
+kind: openssh private key
+expect: wrong passphrase
+secret key: 283e393efc0795bba709f0131be224ed82f8b7101c4aa09f05b10830086c7d6c
+public key: 6edfebfaa0ad77574bfad97de6591fafd2610dbd251df87e517b36a31b00a710
+passphrase: wrong passphrase
+comment: Encrypted OpenSSH key; the wrong passphrase makes the check integers differ.
+
+-----BEGIN OPENSSH PRIVATE KEY-----
+b3BlbnNzaC1rZXktdjEAAAAACmFlczI1Ni1jdHIAAAAGYmNyeXB0AAAAGAAAABA82cDR5E
+MeB0xJqTgN+a50AAAAEAAAAAEAAAAzAAAAC3NzaC1lZDI1NTE5AAAAIC0uyMkXwSsoSQ8+
+z4JXJkq5iFNK/Rseg8yE/5V/Xh8KAAAAkAGoIXwjTtU9wNhDj4+SWb1+eFmtJwTY1tGYJn
+3RLQIbEgV7cnHUr2yikL/ZsGBYtVE2D6h76gEcJ2C+bT/NuiGI69GDIcUBB4cq4XlzzDzF
+GnSHSIJINb9+3gAQfJ0gHl40txTaxYGsa3/mUtnr7HsTQ4gfjMyfhoL+VV5q+Lhqx4QWof
+xyOsJcmXBdKaovlw==
+-----END OPENSSH PRIVATE KEY-----

@@ -1,0 +1,10 @@
+kind: crypt4gh private key
+expect: key failure
+secret key: 2f866af94612ce03a3ca69c63794ee7723259fd9cddd423711a4195c92d59966
+public key: 0df20460ea9d44f1c024a76e7b9f07300a10e15afc1444732e850c75c51c557d
+passphrase: passphrase
+comment: Unknown kdfname 'argon2'.
+
+-----BEGIN CRYPT4GH PRIVATE KEY-----
+YzRnaC12MQAGYXJnb24yABQAAAAAt0lwaFyv/QKPlSWjuYRjEgARY2hhY2hhMjBfcG9seTEzMDUAPDufXXJnKhz2yHTv5Z5jjxSyutGNz5HnabJXP36JPTNcKNnRP3snZaCXqV8JVzs8h9+4S1mynh8pewXXSQ==
+-----END CRYPT4GH PRIVATE KEY-----

@@ -1,0 +1,8 @@
+kind: crypt4gh public key
+expect: success
+public key: d54d83167834db725eae80fd82d4726c23671562e873052b3906423ed84f5051
+comment: Public key file.
+
+-----BEGIN CRYPT4GH PUBLIC KEY-----
+1U2DFng023JeroD9gtRybCNnFWLocwUrOQZCPthPUFE=
+-----END CRYPT4GH PUBLIC KEY-----

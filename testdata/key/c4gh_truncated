@@ -1,0 +1,10 @@
+kind: crypt4gh private key
+expect: key failure
+secret key: 139206d2d18bc0a6e5bfc62ef0fb3efcba865ba2c500ea2e1197e7854de1d4d1
+public key: 8fbdf22d89c10ea04a0352a03dc220a40890e3a341276e9462127a2a51b0ed0f
+passphrase: passphrase
+comment: The key blob ends in the middle of the encrypted key.
+
+-----BEGIN CRYPT4GH PRIVATE KEY-----
+YzRnaC12MQAGc2NyeXB0ABQAAAAAZ4KuMPLRXqqqMXOw6dRKwQARY2hhY2hhMjBfcG9seTEzMDUAPLm9KiGcHfEL2dQ4rm4A5MZFVDAoMQvqT5q4qWCMFLGS3O42lCz374U=
+-----END CRYPT4GH PRIVATE KEY-----

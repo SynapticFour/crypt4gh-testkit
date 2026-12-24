@@ -1,0 +1,7 @@
+kind: crypt4gh public key
+expect: key failure
+comment: The public key is 31 bytes long.
+
+-----BEGIN CRYPT4GH PUBLIC KEY-----
+b0rXIcQvan7mpw/Jc9HUK21/zq+ZpLrOmRm/5sPA2w==
+-----END CRYPT4GH PUBLIC KEY-----

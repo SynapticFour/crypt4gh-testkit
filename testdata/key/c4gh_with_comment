@@ -1,0 +1,10 @@
+kind: crypt4gh private key
+expect: success
+secret key: a2eefb66e72aa8eb4ab9d04fd4789c5f81b8efc67919112836037d05e05bf915
+public key: 2e7c39087e68864a2d9ecb9923244acd9574efb780065a98df01732377365a3d
+passphrase: passphrase
+comment: Encrypted private key with the optional comment field.
+
+-----BEGIN CRYPT4GH PRIVATE KEY-----
+YzRnaC12MQAGc2NyeXB0ABQAAAAAwivoZHa7vtBQI8e8eizIDAARY2hhY2hhMjBfcG9seTEzMDUAPOozKmILLL84eCniwe/fvSUS7e2b4uE++ZvqhaH4sCj4SmtqXSE8J0tLDlffoPC+ezBL7sB+jb1gjoba/QATdGVzdCBrZXksIG5vIHNlY3JldA==
+-----END CRYPT4GH PRIVATE KEY-----

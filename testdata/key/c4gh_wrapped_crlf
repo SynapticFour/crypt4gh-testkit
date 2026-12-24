@@ -1,0 +1,12 @@
+kind: crypt4gh private key
+expect: success
+secret key: d17c4909a0a626ff8f42a2e8b66a39ebfeec0bc003914ee69e1a131588ee2e41
+public key: ba091a08def4b70d44f60b7f8ef3c8bfd4d21b32c0f44cbea9b80b7da89d9d73
+passphrase: passphrase
+comment: Base64 wrapped at 64 columns with CRLF line endings.
+
+-----BEGIN CRYPT4GH PRIVATE KEY-----
+YzRnaC12MQAGc2NyeXB0ABQAAAAAfJ1TvrUDMnaN86cYetqvQQARY2hhY2hhMjBf
+cG9seTEzMDUAPB92LiVpiNm4G/W6Z17yLnCDeI2NNpU6ZORRsv/1FbBl4rL0QKBN
+fPqNIUI6p8YW8BXFZYHBaEsMajIRcA==
+-----END CRYPT4GH PRIVATE KEY-----

@@ -1,0 +1,10 @@
+kind: crypt4gh private key
+expect: wrong passphrase
+secret key: d60e779c2c32687b31c1a599ae30b0d2480993a783245797abac48da630dd8b7
+public key: 815b435499b98224aa87a3c3c492e681933b7f5289efcbf095ab9debbeea0a19
+passphrase: wrong passphrase
+comment: bcrypt key; the given passphrase is wrong, so the tag check fails.
+
+-----BEGIN CRYPT4GH PRIVATE KEY-----
+YzRnaC12MQAGYmNyeXB0ABQAAABkIu/CEbUJUmROX1DoKX1RiwARY2hhY2hhMjBfcG9seTEzMDUAPKqAOFLOuIlJwbr/S8j1JF7PP3ECOxo+2s4RntzrdZXm7ZF9gQnLxetoTnWI4IP2fLFPTi1A/UXEsfrB8g==
+-----END CRYPT4GH PRIVATE KEY-----

@@ -1,0 +1,6 @@
+kind: openssh public key
+expect: success
+public key: e6ba9a700b9cf3b29406a7ae1bdcdbe1b7df0f110cd2e930a771225b4078a514
+comment: OpenSSH ed25519 public key line, converted to X25519.
+
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBU/7YBqze0qfyTZXkQUB/f12AgF9J1hCSGdNuCBzWkZ testkit

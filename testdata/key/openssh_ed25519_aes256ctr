@@ -1,0 +1,15 @@
+kind: openssh private key
+expect: success
+secret key: 78ab63b555b850fe3486f9a3cf5ae024aaac10ceea55077e4eb681aa4a8fcd7d
+public key: ff54889dc7a743bfbec091777e7030f46e87895e74f0bedca40649397370a768
+passphrase: correct horse battery staple
+comment: OpenSSH ed25519 private key encrypted with bcrypt_pbkdf and aes256-ctr.
+
+-----BEGIN OPENSSH PRIVATE KEY-----
+b3BlbnNzaC1rZXktdjEAAAAACmFlczI1Ni1jdHIAAAAGYmNyeXB0AAAAGAAAABD+w2skgW
+xAtI8WwfzHSrm2AAAAEAAAAAEAAAAzAAAAC3NzaC1lZDI1NTE5AAAAIFLrQov7hPe4vlO3
+w18U06Xx95FTJTao4XhKmnDWWbHwAAAAkKSCNNHncFc2y0g9PJJalcnXYc/YSuYdEe+hjG
+lo9Buee9ViA/EwbgwS/CRfMfGLFSV0xpd7GUvOq0hAZ+17E/ENZ5JDuOtxXmtYn5IAdn8W
+gDU1+AK1IuapolQVBCZhaW6bOcFcTUBJjfRQi8YZH7WIeJMmsRQf8ApvUL8GpoT64XSP2b
+Eo73zvnheElQWMPA==
+-----END OPENSSH PRIVATE KEY-----

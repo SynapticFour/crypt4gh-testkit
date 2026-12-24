@@ -1,0 +1,7 @@
+kind: crypt4gh private key
+expect: key failure
+secret key: 192d66a4a5270b57cb44fc7d940a54b237c6b57be93aa775308c424c3bf7c5d0
+public key: 4c3d314af1071678b44158d24a0842d619a083ff4286235c04801dddf2d6be7a
+comment: The file is not PEM (no BEGIN line).
+
+YzRnaC12MQAEbm9uZQAEbm9uZQAgGS1mpKUnC1fLRPx9lApUsjfGtXvpOqd1MIxCTDv3xdA=

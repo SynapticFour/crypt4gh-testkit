@@ -1,0 +1,9 @@
+kind: crypt4gh private key
+expect: key failure
+secret key: 87a14af6b3454d605155e4795b1757127d2b55195cf9b97bac6b08b602ca3c23
+public key: 273dc5bf7e6e2b0012c799f0a62d870802f8bd4e388591a85244165daa159b14
+comment: The magic word is 'c4gh-v2'.
+
+-----BEGIN CRYPT4GH PRIVATE KEY-----
+YzRnaC12MgAEbm9uZQAEbm9uZQAgh6FK9rNFTWBRVeR5WxdXEn0rVRlc+bl7rGsItgLKPCM=
+-----END CRYPT4GH PRIVATE KEY-----

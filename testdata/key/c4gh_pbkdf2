@@ -1,0 +1,10 @@
+kind: crypt4gh private key
+expect: success
+secret key: c58308310acdf4aebbca8b9051ae943b30b303906aff0b5fcd65a9dd6c0d2c0f
+public key: 5d8f96eea03933d26e51bf907a251c24fc9e6caf859902a4fd58b6a84d605875
+passphrase: correct horse battery staple
+comment: Private key encrypted with PBKDF2-HMAC-SHA256 (100000 rounds), which the reference implementation reads.
+
+-----BEGIN CRYPT4GH PRIVATE KEY-----
+YzRnaC12MQAScGJrZGYyX2htYWNfc2hhMjU2ABQAAYag1OI/rdjXByehxXMHmccqZQARY2hhY2hhMjBfcG9seTEzMDUAPOfHHDlWiZkioye6PXdQsatKql3IjAtCh6Fh400wRmj4ynzUMGGMJ3caoidvSSdgcFjwLUfqHMqwes9HXw==
+-----END CRYPT4GH PRIVATE KEY-----

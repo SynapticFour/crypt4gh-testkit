@@ -1,0 +1,9 @@
+kind: crypt4gh private key
+expect: success
+secret key: 24b1c993eb24e2fdb41e698f29e0bbd279a044d4b51f388f5f955dbb95be4ae8
+public key: bfbad295829275262f6f650c9b7ab7b2d7248bdeba13db31739701ef6df7852b
+comment: Unencrypted private key (kdfname and ciphername 'none').
+
+-----BEGIN CRYPT4GH PRIVATE KEY-----
+YzRnaC12MQAEbm9uZQAEbm9uZQAgJLHJk+sk4v20HmmPKeC70nmgRNS1HziPX5Vdu5W+Sug=
+-----END CRYPT4GH PRIVATE KEY-----

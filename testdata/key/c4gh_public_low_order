@@ -1,0 +1,7 @@
+kind: crypt4gh public key
+expect: key failure
+comment: The public key is all zeros (a low-order point); encrypting to it would give a shared secret anyone can compute.
+
+-----BEGIN CRYPT4GH PUBLIC KEY-----
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=
+-----END CRYPT4GH PUBLIC KEY-----

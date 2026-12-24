@@ -1,0 +1,79 @@
+{"implementation": "crypt4gh (Python) 1.8.6"}
+{"vector": "file/bad_magic", "expect": "header failure", "result": "pass", "detail": "ValueError: Not a CRYPT4GH formatted file"}
+{"vector": "file/data_key_too_short", "expect": "packet failure", "result": "pass", "detail": "ValueError: Could not decrypt that block"}
+{"vector": "file/edit_list_discard_all", "expect": "success", "result": "fail", "detail": "error: AssertionError: "}
+{"vector": "file/edit_list_empty", "expect": "success", "result": "fail", "detail": "error: AssertionError: You can not call this function without an edit_list"}
+{"vector": "file/edit_list_even", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "file/edit_list_first", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "file/edit_list_odd", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "file/edit_list_past_end", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "file/edit_list_single", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "file/edit_list_truncated", "expect": "packet failure", "result": "pass", "detail": "ValueError: Invalid edit list"}
+{"vector": "file/edit_list_zero_lengths", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "file/empty", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "file/empty_file", "expect": "header failure", "result": "pass", "detail": "ValueError: Header too small"}
+{"vector": "file/full_segment_plus_one", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "file/limitation_segments_reordered", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "file/limitation_truncated_at_boundary", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "file/low_order_writer_key", "expect": "no data key", "result": "pass", "detail": "ValueError: No supported encryption method"}
+{"vector": "file/missing_packet", "expect": "header failure", "result": "pass", "detail": "ValueError: Invalid packet length -4"}
+{"vector": "file/mixed_data_methods", "expect": "packet failure", "result": "pass", "detail": "ValueError: Unsupported bulk encryption method: 1"}
+{"vector": "file/no_packets", "expect": "no data key", "result": "pass", "detail": "ValueError: No supported encryption method"}
+{"vector": "file/one_byte", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "file/one_full_segment", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "file/only_edit_list", "expect": "no data key", "result": "fail", "detail": "accepted (0 bytes released)"}
+{"vector": "file/packet_length_past_eof", "expect": "header failure", "result": "pass", "detail": "ValueError: Packet 0 too small"}
+{"vector": "file/packet_length_too_small", "expect": "header failure", "result": "pass", "detail": "ValueError: Invalid packet length -1"}
+{"vector": "file/packet_mac_tampered", "expect": "no data key", "result": "pass", "detail": "ValueError: No supported encryption method"}
+{"vector": "file/packet_too_short_for_method", "expect": "header failure", "result": "pass", "detail": "ValueError: No supported encryption method"}
+{"vector": "file/packet_writer_key_changed", "expect": "no data key", "result": "pass", "detail": "ValueError: No supported encryption method"}
+{"vector": "file/padded_data_key_packet", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "file/range_across_segments", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "file/range_at_boundary", "expect": "success", "result": "fail", "detail": "wrong plaintext (0 bytes)"}
+{"vector": "file/range_to_end", "expect": "success", "result": "fail", "detail": "wrong plaintext (72 bytes)"}
+{"vector": "file/range_within_segment", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "file/segment_ciphertext_changed", "expect": "payload failure", "result": "pass", "detail": "ValueError: Could not decrypt that block"}
+{"vector": "file/segment_from_other_file", "expect": "payload failure", "result": "pass", "detail": "ValueError: Could not decrypt that block"}
+{"vector": "file/segment_mac_first", "expect": "payload failure", "result": "pass", "detail": "ValueError: Could not decrypt that block"}
+{"vector": "file/segment_mac_last", "expect": "payload failure", "result": "pass", "detail": "ValueError: Could not decrypt that block"}
+{"vector": "file/segment_mac_middle", "expect": "payload failure", "result": "pass", "detail": "ValueError: Could not decrypt that block"}
+{"vector": "file/segment_nonce_changed", "expect": "payload failure", "result": "pass", "detail": "ValueError: Could not decrypt that block"}
+{"vector": "file/segment_unknown_key", "expect": "payload failure", "result": "pass", "detail": "ValueError: Could not decrypt that block"}
+{"vector": "file/short_text", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "file/three_segments", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "file/trailing_bytes", "expect": "payload failure", "result": "pass", "detail": "AssertionError: "}
+{"vector": "file/truncated_before_packet_count", "expect": "header failure", "result": "pass", "detail": "ValueError: Header too small"}
+{"vector": "file/truncated_inside_segment", "expect": "payload failure", "result": "pass", "detail": "ValueError: Could not decrypt that block"}
+{"vector": "file/truncated_magic", "expect": "header failure", "result": "pass", "detail": "ValueError: Header too small"}
+{"vector": "file/two_data_keys", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "file/two_edit_lists", "expect": "packet failure", "result": "pass", "detail": "ValueError: Invalid file: Too many edit list packets"}
+{"vector": "file/two_reader_keys", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "file/two_recipients_first", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "file/two_recipients_second", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "file/unknown_packet_method_ignored", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "file/unknown_packet_method_only", "expect": "no data key", "result": "pass", "detail": "ValueError: No supported encryption method"}
+{"vector": "file/unsupported_data_method", "expect": "packet failure", "result": "pass", "detail": "ValueError: Unsupported bulk encryption method: 1"}
+{"vector": "file/version_0", "expect": "header failure", "result": "pass", "detail": "ValueError: Unsupported CRYPT4GH version"}
+{"vector": "file/version_2", "expect": "header failure", "result": "pass", "detail": "ValueError: Unsupported CRYPT4GH version"}
+{"vector": "file/writer_long_term_key", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "file/wrong_key", "expect": "no data key", "result": "pass", "detail": "ValueError: No supported encryption method"}
+{"vector": "key/c4gh_bad_magic", "expect": "key failure", "result": "pass", "detail": "ValueError: Invalid key format"}
+{"vector": "key/c4gh_bcrypt", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "key/c4gh_bcrypt_wrong_passphrase", "expect": "wrong passphrase", "result": "pass", "detail": "SystemExit: 2"}
+{"vector": "key/c4gh_not_pem", "expect": "key failure", "result": "pass", "detail": "ValueError: Not a PEM format"}
+{"vector": "key/c4gh_pbkdf2", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "key/c4gh_public", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "key/c4gh_public_low_order", "expect": "key failure", "result": "pass", "detail": "SystemError: <built-in function kx_server> returned a result with an exception set"}
+{"vector": "key/c4gh_public_short", "expect": "key failure", "result": "pass", "detail": "AssertionError: Wrong key sizes"}
+{"vector": "key/c4gh_scrypt", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "key/c4gh_scrypt_wrong_passphrase", "expect": "wrong passphrase", "result": "pass", "detail": "SystemExit: 2"}
+{"vector": "key/c4gh_truncated", "expect": "key failure", "result": "pass", "detail": "SystemExit: 2"}
+{"vector": "key/c4gh_unencrypted", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "key/c4gh_unknown_cipher", "expect": "key failure", "result": "pass", "detail": "SystemExit: 2"}
+{"vector": "key/c4gh_unknown_kdf", "expect": "key failure", "result": "pass", "detail": "SystemExit: 2"}
+{"vector": "key/c4gh_with_comment", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "key/c4gh_wrapped_crlf", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "key/openssh_ed25519", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "key/openssh_ed25519_aes256ctr", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "key/openssh_ed25519_public", "expect": "success", "result": "pass", "detail": ""}
+{"vector": "key/openssh_ed25519_wrong_passphrase", "expect": "wrong passphrase", "result": "pass", "detail": "SystemExit: 2"}
